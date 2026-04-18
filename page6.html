@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I'm Sorry 💔</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', cursive;
+      background: linear-gradient(135deg, #ffd6e8, #ffe6f0);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      position: relative;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #ff4d88;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.3em;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .cat {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(-15px); }
+}
+
+    .flowers {
+      position: absolute;
+      font-size: 30px;
+      animation: float 5s infinite ease-in-out;
+    }
+
+    .flower1 { top: -20px; left: -20px; }
+    .flower2 { bottom: -20px; right: -20px; }
+    .flower3 { top: -20px; right: -20px; }
+    .flower4 { bottom: -20px; left: -20px; }
+
+    button {
+      background: #ff66a3;
+      border: none;
+      padding: 12px 25px;
+      color: white;
+      font-size: 1.1em;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff3385;
+      transform: scale(1.1);
+    }
+    .heart {
+    position:absolute;
+    font-size:20px;
+    animation: float 6s linear infinite;
+}
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="flowers flower1">🌸</div>
+  <div class="flowers flower2">🌼</div>
+  <div class="flowers flower3">🌺</div>
+  <div class="flowers flower4">🌷</div>
+
+ <img src="sorry.gif" width="300">
+  <h1>I'm Really Sorry 💔</h1>
+  <p>I didn’t mean to hurt you...<br>
+  Please forgive me 🥺</p>
+
+  <button onclick="forgive()">Forgive Me?</button>
+</div>
+
+<script>
+  function forgive() {
+  window.location.href = "page7.html";
+}
+</script>
+
+</body>
+</html>

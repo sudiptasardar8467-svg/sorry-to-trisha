@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>I'm Sorry 💔</title>
+
+<style>
+body {
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to top, #ffd6e0, #fff0f5);
+    text-align:center;
+    overflow:hidden;
+}
+
+/* flowers */
+.flower {
+    position:absolute;
+    font-size:24px;
+    animation: float 8s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity:1; }
+    100% { transform: translateY(-10vh); opacity:0; }
+}
+
+/* container */
+.container {
+    margin-top:10%;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:60%;
+    margin-left:auto;
+    margin-right:auto;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(30px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+h1 {
+    color:#ff4d6d;
+}
+
+/* cat */
+.cat {
+    font-size:50px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0);}
+    50% { transform: translateY(-15px);}
+}
+
+/* button */
+button {
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover {
+    transform:scale(1.1);
+    box-shadow:0 0 15px #ff4d6d;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="cat">🐱</div>
+
+    <h1>I'm Really Sorry...</h1>
+
+    <p>
+        I know I made a mistake...<br>
+        And I truly regret it 💔<br><br>
+
+        You mean a lot to me 🌸<br>
+        I never wanted to hurt you...<br><br>
+
+        I just hope someday you can forgive me 🐱💖
+    </p>
+
+    <button onclick="nextPage()">Next</button>
+</div>
+
+<script>
+// flowers animation
+function createFlower(){
+    let flower=document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerHTML="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.fontSize=(Math.random()*20+15)+"px";
+
+    document.body.appendChild(flower);
+
+    setTimeout(()=>{ flower.remove(); },8000);
+}
+setInterval(createFlower,500);
+
+// go to next page
+function nextPage(){
+    window.location.href = "page5.html";
+}
+</script>
+
+</body>
+</html>
